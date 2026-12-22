@@ -27,7 +27,11 @@ dev = ["pytest>=8", "ruff>=0.9"]
 [tool.setuptools]
 packages = [
     "core",
+    "simforge.elevator_dispatch",
 ]
+
+[tool.setuptools.package-dir]
+"simforge.elevator_dispatch" = "projects/elevator-dispatch"
 
 [tool.setuptools.package-data]
 "*" = ["config.yaml"]

@@ -1,0 +1,9 @@
+# Paths are relative to this file. Use --case to change the schedule.
+case: 42
+group: mixed
+intensity: 1.0
+seed: 11
+baseline: b2
+fps: 10
+policy: ../../assets/elevator-dispatch/policy.zip
+output_dir: ../../outputs/elevator-dispatch
