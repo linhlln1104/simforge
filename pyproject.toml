@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "simforge"
+version = "0.1.0"
+description = "Compact reinforcement learning experiments with paired simulation replays."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = [
+    "gymnasium>=1.0,<2",
+    "numpy>=1.26,<3",
+    "pyyaml>=6",
+    "opencv-python-headless>=4.10,<6",
+    "imageio-ffmpeg>=0.6",
+    "pillow>=10.1",
+    "gradio>=6,<7",
+]
+
+[project.optional-dependencies]
+train = ["torch>=2.5,<3"]
+dev = ["pytest>=8", "ruff>=0.9"]
+
+[tool.setuptools]
+packages = [
+    "core",
+]
+
+[tool.setuptools.package-data]
+"*" = ["config.yaml"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "projects"]
+python_files = ["test_*.py", "checks.py"]
+pythonpath = ["."]
+addopts = "-q --import-mode=importlib"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E","F","I","UP","B"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["core", "simforge"]
