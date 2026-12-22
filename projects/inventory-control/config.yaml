@@ -1,0 +1,8 @@
+# Paths are relative to this file.
+case: 42
+group: promotion
+seed: 11
+baseline: b2
+fps: 12
+policy: ../../assets/inventory-control/policy.zip
+output_dir: ../../outputs/inventory-control
