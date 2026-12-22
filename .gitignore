@@ -1,0 +1,16 @@
+/.venv*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+*.egg-info/
+build/
+dist/
+outputs/
+runs/
+*.log
+.env
+.gradio/
+.DS_Store
+Thumbs.db
