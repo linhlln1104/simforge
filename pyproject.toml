@@ -31,6 +31,7 @@ packages = [
     "simforge.inventory_control",
     "simforge.queue_autoscaling",
     "simforge.robot_coverage",
+    "simforge.ev_charging",
 ]
 
 [tool.setuptools.package-dir]
@@ -38,6 +39,7 @@ packages = [
 "simforge.inventory_control" = "projects/inventory-control"
 "simforge.queue_autoscaling" = "projects/queue-autoscaling"
 "simforge.robot_coverage" = "projects/robot-coverage"
+"simforge.ev_charging" = "projects/ev-charging"
 
 [tool.setuptools.package-data]
 "*" = ["config.yaml"]
