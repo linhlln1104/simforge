@@ -1,0 +1,8 @@
+# Paths are relative to this file.
+case: 42
+group: clutter
+seed: 11
+baseline: b2
+fps: 10
+policy: ../../assets/robot-coverage/policy.zip
+output_dir: ../../outputs/robot-coverage
