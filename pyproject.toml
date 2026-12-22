@@ -29,11 +29,13 @@ packages = [
     "core",
     "simforge.elevator_dispatch",
     "simforge.inventory_control",
+    "simforge.queue_autoscaling",
 ]
 
 [tool.setuptools.package-dir]
 "simforge.elevator_dispatch" = "projects/elevator-dispatch"
 "simforge.inventory_control" = "projects/inventory-control"
+"simforge.queue_autoscaling" = "projects/queue-autoscaling"
 
 [tool.setuptools.package-data]
 "*" = ["config.yaml"]

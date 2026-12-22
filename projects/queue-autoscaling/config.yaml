@@ -1,0 +1,8 @@
+# Resolve paths from this file. One frame represents 15 simulated seconds.
+case: 42
+group: flash
+seed: 11
+baseline: b2
+fps: 10
+policy: ../../assets/queue-autoscaling/policy.zip
+output_dir: ../../outputs/queue-autoscaling
